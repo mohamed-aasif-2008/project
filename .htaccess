@@ -1,0 +1,5 @@
+# Block direct web access to anything sensitive (Apache)
+<FilesMatch "\.(sql|json|md|log)$">
+  Require all denied
+</FilesMatch>
+Options -Indexes
